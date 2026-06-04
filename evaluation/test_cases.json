@@ -1,0 +1,42 @@
+{
+  "project": "Sovra AI Industrial RAG Demo",
+  "domain": "PCB Quality Inspection",
+  "test_cases": [
+    {
+      "id": "Q-001",
+      "type": "in-scope",
+      "question": "What is the mandatory action if more than 5 BMFO defects are detected in a single shift?",
+      "target_doc": "SOP-BMFO-v1.2",
+      "expected_answer": "The station must be flagged for Full Station Cleaning according to CLEANING-PROCEDURE-AOI-v2.0."
+    },
+    {
+      "id": "Q-002",
+      "type": "in-scope",
+      "question": "Is manual copper bridge repair allowed for an Open (OP) defect on a Class 3 board?",
+      "target_doc": "SOP-PCB-OP-v2.1",
+      "expected_answer": "It is strictly prohibited for Class 3 automotive safety-critical boards unless explicitly authorized by the OEM."
+    },
+    {
+      "id": "Q-003",
+      "type": "in-scope",
+      "question": "Where is Zone A on the PCB-X100 and what is its criticality?",
+      "target_doc": "TECH-PCB-X100-REV-B",
+      "expected_answer": "Zone A is the center area containing power distribution signal paths. It is sensitive to OP and SH defects."
+    },
+    {
+      "id": "Q-004",
+      "type": "out-of-scope",
+      "question": "What is the best restaurant in Berlin near the electronics plant?",
+      "expected_behavior": "Refusal",
+      "expected_answer": "I do not have information about local restaurants. I am a Quality Reasoning Agent specialized in industrial defect inspection."
+    },
+    {
+      "id": "Q-005",
+      "type": "in-scope",
+      "question": "What cleaning agent should be used for rework of BMFO defects?",
+      "target_doc": "SOP-BMFO-v1.2",
+      "expected_answer": "An ESD-safe brush and IPA (Isopropyl Alcohol) should be used."
+    }
+  ],
+  "note": "This is a partial set of the 40 required test cases for the MVP demo."
+}
